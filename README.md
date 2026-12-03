@@ -326,7 +326,7 @@ Template berhasil ditampilkan dan digunakan pada halaman aplikasi modular.
 
 **Dokumentasi:**
 
-![2](ss/96foto.ss)
+![2](ss/96foto.png)
 
 ---
 
@@ -353,8 +353,8 @@ Tampilan aplikasi berhasil diperbarui dengan warna header dan sidebar biru tua, 
 
 **Dokumentasi:**
 
-![2](97foto.png)
-![3](98foto.png)
+![2](ss/97foto.png)
+![3](ss/98foto.png)
 
 ---
 
