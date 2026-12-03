@@ -81,7 +81,7 @@ Program berhasil menampilkan data tiga mahasiswa, yaitu Andi, Budi, dan Citra.
 
 **Dokumentasi:**
 
-Tambahkan screenshot hasil output `mahasiswa.php`.
+![mahasiswa](ss/2foto.png)
 
 ---
 
@@ -110,7 +110,7 @@ Form input berhasil ditampilkan di browser dengan beberapa jenis kolom input, se
 
 **Dokumentasi:**
 
-Tambahkan screenshot tampilan form input yang sudah berhasil dibuka di browser.
+![password](ss/3foto.png)
 
 ---
 
@@ -133,7 +133,8 @@ Database `latihan_oop` dan tabel `users` berhasil dibuat melalui phpMyAdmin.
 
 **Dokumentasi:**
 
-Tambahkan screenshot phpMyAdmin yang memperlihatkan database `latihan_oop` dan tabel `users`.
+![email](ss/4foto.png)
+![emil](ss/4Dfoto.png)
 
 ---
 
@@ -161,7 +162,7 @@ Koneksi database berhasil dilakukan dengan menampilkan pesan:
 
 **Dokumentasi:**
 
-Tambahkan screenshot hasil pengujian koneksi database di browser.
+![ya](ss/5foto.png)
 
 ---
 
@@ -194,12 +195,12 @@ Berhasil menambahkan data pengguna, menampilkan data pengguna, dan menghapus dat
 
 **Dokumentasi:**
 
-Tambahkan screenshot:
-- Form tambah pengguna.
-- Pesan berhasil menambahkan pengguna.
-- Daftar pengguna.
-- Pesan berhasil menghapus pengguna.
-- Tabel users di phpMyAdmin.
+![1](ss/61foto.png)
+![2](ss/62foto.png)
+![3](ss/63foto.png)
+![4](ss/64foto.png)
+![5](ss/65foto.png)
+
 
 ---
 
@@ -222,7 +223,8 @@ Struktur aplikasi modular berhasil dibuat dan halaman dapat diakses melalui URL 
 
 **Dokumentasi:**
 
-Tambahkan screenshot struktur folder proyek di Visual Studio Code.
+![2](ss/71foto.png)
+![2](ss/72foto.png)
 
 ---
 
@@ -252,7 +254,11 @@ Class Database berhasil digunakan untuk mengambil, menambahkan, mengubah, dan me
 
 **Dokumentasi:**
 
-Tambahkan screenshot tabel `artikel` pada phpMyAdmin dan kode method artikel pada `Database.php`.
+![1](ss/81foto.png)
+![2](ss/82foto.png)
+![3](ss/83foto.png)
+![4](ss/84foto.png)
+![5](ss/85foto.png)
 
 ---
 
@@ -291,13 +297,11 @@ Seluruh fitur CRUD artikel berhasil diuji.
 
 **Dokumentasi:**
 
-Tambahkan screenshot:
-- Halaman daftar artikel.
-- Form tambah artikel.
-- Artikel yang berhasil ditambahkan.
-- Form ubah artikel yang sudah terisi.
-- Artikel setelah berhasil diubah.
-- Halaman daftar artikel setelah data berhasil dihapus.
+![3](ss/91foto.png)
+![3](ss/92foto.png)
+![3](ss/93foto.png)
+![3](ss/94foto.png)
+![3](ss/95foto.png)
 
 ---
 
@@ -322,7 +326,7 @@ Template berhasil ditampilkan dan digunakan pada halaman aplikasi modular.
 
 **Dokumentasi:**
 
-Tambahkan screenshot tampilan aplikasi yang memperlihatkan header, sidebar, area konten, dan footer.
+![2](ss/96foto.ss)
 
 ---
 
@@ -349,7 +353,8 @@ Tampilan aplikasi berhasil diperbarui dengan warna header dan sidebar biru tua, 
 
 **Dokumentasi:**
 
-Tambahkan screenshot tampilan akhir aplikasi setelah CSS diterapkan.
+![2](97foto.png)
+![3](98foto.png)
 
 ---
 
@@ -376,7 +381,7 @@ Routing berhasil berjalan dan sistem dapat menampilkan halaman 404 ketika alamat
 
 **Dokumentasi:**
 
-Tambahkan screenshot hasil pengujian halaman 404 di browser.
+![2](ss/99foto.png)
 
 ---
 
